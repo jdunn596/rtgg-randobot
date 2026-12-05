@@ -175,16 +175,15 @@ class Branch:
 
     def should_update(self):
         current_time = datetime.now()
-        if current_time - self.last_updated < timedelta(days=1):
+        if current_time - self.last_updated < timedelta(hours=1):
             return False
         return True
     
     def update(self):
         latest_version = self.get_latest_version()
-        if latest_version != self.version:
-            self.version = latest_version
-            self.load_presets()
-            self.last_updated = datetime.now()
+        self.version = latest_version
+        self.load_presets()
+        self.last_updated = datetime.now()
 
     def load_presets(self):
         settings = requests.get(self.settings_endpoint).json()

@@ -205,6 +205,7 @@ class RandoHandler(RaceHandler):
                 await self.change_branch(args[0])
                 if self.state.get('pinned_msg'):
                     await self.unpin_message(self.state['pinned_msg'])
+                    del self.state['pinned_msg']
             else:
                 await self.send_message(
                     'Sorry %(reply_to)s, that option does not exist. '
