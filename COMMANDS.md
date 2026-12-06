@@ -18,7 +18,7 @@ Usable by: **race moderators only**
 
 Force a specific development branch or all development branches to update their verisons
 and presets. Otherwise, RandoBot will check for an update to a branch when switched to once
-every 24 hours.
+every 1 hour.
 
 Usage: `!update <branch> | all`
 

@@ -160,6 +160,7 @@ class RandoHandler(RaceHandler):
     async def end(self):
         if self.state.get('pinned_msg'):
             await self.unpin_message(self.state['pinned_msg'])
+            del self.state['pinned_msg']
 
     async def chat_message(self, data):
         message = data.get('message', {})
@@ -283,6 +284,10 @@ class RandoHandler(RaceHandler):
                 else:
                     self.zsr.version_map[args[0]].update()
                     await self.send_message(f'{self.zsr.version_map[args[0]].name} has been updated.')
+
+                if self.state.get('pinned_msg'):
+                    await self.unpin_message(self.state['pinned_msg'])
+                    del self.state['pinned_msg']
                     
                 await self.send_message(
                     f'The currently selected branch is: {self.randomizer_branch.name} v{self.randomizer_branch.version}',
