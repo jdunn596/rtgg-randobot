@@ -118,7 +118,7 @@ class RandoHandler(RaceHandler):
                             msg_actions.BoolInput(
                                 name='--withpassword',
                                 label='Password',
-                                help_text='Locks file creation behind a 6 ocarina notes password provided at countdown start',
+                                help_text='Locks file creation behind a 6-10 button password provided at countdown start',
                             ),
                         ),
                     ),
@@ -244,7 +244,7 @@ class RandoHandler(RaceHandler):
                         msg_actions.BoolInput(
                             name='--withpassword',
                             label='Password',
-                            help_text='Locks file creation behind a 6 ocarina notes password provided at countdown start',
+                            help_text='Locks file creation behind a 6-10 button password provided at countdown start',
                         ),
                     ),
                 ),
@@ -306,7 +306,7 @@ class RandoHandler(RaceHandler):
                                 msg_actions.BoolInput(
                                     name='--withpassword',
                                     label='Password',
-                                    help_text='Locks file creation behind a 6 ocarina notes password provided at countdown start',
+                                    help_text='Locks file creation behind a 6-10 button password provided at countdown start',
                                 ),
                             ),
                         ),
